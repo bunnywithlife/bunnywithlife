@@ -1,4 +1,4 @@
-#  I'm Neha .
+#  I'm Neha  ^_^.
 
  <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E90FF&center=true&vcenter=true&width=500&lines=IT+Student+%7C+Angular+%26+Web+Dev;Cybersecurity+%26+Networking+Enthusiast;Building+Cool+Projects" alt="Typing SVG" />
