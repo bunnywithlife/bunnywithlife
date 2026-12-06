@@ -7,12 +7,11 @@
 
 <br />
 
-###  About Me
+## About Me
 
-* 🎓 **Education:** Information Technology Student
-* 🛠️ **Currently working on:** Angular Web Applications & Networking Projects
-* ⚡ **Interests:** Cybersecurity, Web Development & Video Editing
-
+- 🎓 *Education:* Information Technology Student
+- 🛠️ *Currently working on:* Networking Labs (Cisco) & Cybersecurity
+- ⚡ *Interests:* Network Security, CTFs, Linux & Video Editing
 ---
 
 ### 🛠️ Tech & Tools
